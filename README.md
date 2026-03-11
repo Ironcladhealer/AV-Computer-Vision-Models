@@ -1,2 +1,2 @@
 # AV-Computer-Vision-Models
-Several models like 
+Several models like onject detection, segmentaion and other things are in this repo.
